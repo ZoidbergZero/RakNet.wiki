@@ -12,7 +12,7 @@ This is a Guide on how to Integrate RakNet into Unity on Windows.
 ### Setting Project "Configuration Properties":
 1. General->Configuration Type = "Dynamic Library(.dll)"
 2. General->Character Set = "Not Set"
-3. C/C++->General->Additional Include Directories = "RAKNET_SOURCEDIR"
+3. C/C++->General->Additional Include Directories = "RAKNET_SOURCEDIR;%(AdditionalIncludeDirectories)"
 4. C/C++->General->SDL checks = "No"
 5. C/C++->Preprocessor->Preprocessor Definitions = "WIN32;_DEBUG;_RAKNET_DLL"
 6. C/C++->Code Generation->Runtime Library = "Multi-threaded Debug DLL (/MDd)"
