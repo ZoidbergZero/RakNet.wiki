@@ -1,13 +1,13 @@
 This is a Guide on how to Integrate RakNet into Unity on Windows.
 
-## 1. Generate The Swig Wrapper Files:
-* Go to the Swig Directory Eg. "RAKNET_ROOTDIR/DependentExtensions/Swig"
+## 1. Generate the Swig wrapper files:
+* Go to the Swig directory eg. "RAKNET_ROOTDIR/DependentExtensions/Swig"
 * Run Swig 2.0.12 with the Following Command:
 `"SWIG2.0.12_INSTALLDIRECTORY"/swig.exe -c++ -csharp -namespace RakNet -I”PATH_TO_RAKNETSOURCE” -I”SwigInterfaceFiles” -outdir SwigOutput\SwigCSharpOutput -o SwigOutput\CplusDLLIncludes\RakNet_wrap.cxx SwigInterfaceFiles\RakNet.i`
 
-## 2. Create the Wrapper DLL
-* Create an Empty CLR Project in VS
-* Import RakNet Source Files with "Project->Add Existing Items"
+## 2. Create the wrapper DLL
+* Create an empty CLR project in VS
+* Import RakNet source files with "Project->Add Existing Items"
 * Import the generated RakNet_wrap.cxx with "Project->Add Existing Items"
 ### Setting Project "Configuration Properties":
 1. General->Configuration Type = "Dynamic Library(.dll)"
@@ -18,8 +18,8 @@ This is a Guide on how to Integrate RakNet into Unity on Windows.
 6. Linker->Input->Additional Dependencies = "ws2_32.lib $(NOINHERIT)"
 * Build the DLL
 
-## 3. Import the Created Files into Unity
-* Copy the DLL and C# Files Into a Unity Projects "Plugins" folder
-* If all went well you can now Access the RakNet Namespace via "using RakNet;" in your C# Scripts.
+## 3. Import the created files into Unity
+* Copy the DLL and C# files into a Unity projects "Plugins" folder
+* If all went well you can now access the RakNet namespace via "using RakNet;" in your C# scripts.
 
-This Guide was Inspired by a Tutorial found [here](https://txcom2003.wordpress.com/2011/05/29/unity-3d-and-raknet-4/)
+This Guide was inspired by a tutorial found [here](https://txcom2003.wordpress.com/2011/05/29/unity-3d-and-raknet-4/)
