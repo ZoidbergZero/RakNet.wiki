@@ -22,6 +22,6 @@ This is a Guide on how to Integrate RakNet into Unity on Windows.
 
 ## 3. Import the created files into Unity
 * Copy the DLL and C# files into a Unity projects "Plugins" folder
-* If all went well you can now access the RakNet namespace via "using RakNet;" in your C# scripts.
+* If all went well you can now access the RakNet namespace in your C# scripts.
 
 This Guide was inspired by a tutorial found [here](https://txcom2003.wordpress.com/2011/05/29/unity-3d-and-raknet-4/)
